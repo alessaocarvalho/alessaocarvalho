@@ -1,32 +1,46 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D2818&height=120&section=header&text=Alisson%20Carvalho&fontSize=40&fontColor=4FC08D&animation=fadeIn" />
 
-  <p>
-    <strong>Full-stack Developer</strong> • Vue.js • Laravel • Belo Horizonte
-  </p>
+# Alisson Carvalho
 
-  <a href="https://linkedin.com/in/alessao">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=4FC08D" />
-  </a>
+**Desenvolvedor Front-end | Vue.js e TypeScript**
+
+Belo Horizonte, MG · [LinkedIn](https://linkedin.com/in/alessaocarvalho) · alissonanderson2013@gmail.com
+
 </div>
 
 ---
 
-### ⚡ Sobre
-Atualmente na **Prodemge**, focado em **Vue 3, TypeScript e Laravel**.
+## Sobre
 
-- 🎓 Graduando em Sistemas de Informação.
-- 🏗️ Aplicando conceitos de POO no ecossistema Laravel.
-- 🎨 Criando interfaces modernas e intuitivas.
+Desenvolvedor front-end na **Prodemge**, onde entrei como estagiário em 2024 e fui efetivado em 2025. Defino padrões de arquitetura front-end para sistemas internos com Vue.js e PrimeVue e integro APIs REST em Laravel e TOTVS RM.
 
-### 🛠️ Stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vue,ts,laravel,php,mysql,git,figma,linux&theme=dark" />
-</div>
+Sistemas que desenvolvi e mantenho:
+- **Agendamento** — centraliza reservas de salas de reunião, estacionamento e estações de trabalho
+- **Gestão de contatos** — melhora a abertura de chamados pelos clientes
+- **Controle de patrimônio** — movimentação e inventário de bens
+
+## Stack
+
+- **Front-end:** Vue.js, TypeScript, JavaScript, HTML5, CSS3, TailwindCSS
+- **Bibliotecas e ferramentas:** PrimeVue, Quasar, Pinia, Vite, Git
+- **Integrações:** APIs REST, Laravel, TOTVS RM
+- **IA aplicada ao desenvolvimento:** GitHub Copilot, Kiro, Antigravity, agentes, MCP, steering files, Google Stitch
+- **Métodos:** Scrum, Kanban
+
+## Formação
+
+- Bacharelado em Sistemas de Informação — PUC Minas (2026)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — PUC Minas (2024)
+
+## Idiomas
+
+- Português — nativo
+- Inglês — intermediário (B1), leitura técnica
 
 ---
 
-### 📊 Atividade
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alessaocarvalho&bg_color=0d1117&color=4FC08D&line=16B7FB&point=ffffff&area=true&area_color=1a3d2b&hide_border=true&radius=0" />
+
+[LinkedIn](https://linkedin.com/in/alessaocarvalho) · [GitHub](https://github.com/alessaocarvalho)
+
 </div>
