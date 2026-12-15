@@ -19,6 +19,10 @@ Sistemas que desenvolvi e mantenho:
 - **Gestão de contatos** — melhora a abertura de chamados pelos clientes
 - **Controle de patrimônio** — movimentação e inventário de bens
 
+## Foco atual
+
+Aprofundando React e TypeScript em projetos pessoais, construindo sobre a base de arquitetura front-end que uso com Vue.js na Prodemge.
+
 ## Stack
 
 - **Front-end:** Vue.js, TypeScript, JavaScript, HTML5, CSS3, TailwindCSS
