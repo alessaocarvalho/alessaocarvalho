@@ -15,9 +15,9 @@ Belo Horizonte, MG · [LinkedIn](https://linkedin.com/in/alessaocarvalho) · ali
 Desenvolvedor front-end na **Prodemge**, onde entrei como estagiário em 2024 e fui efetivado em 2025. Defino padrões de arquitetura front-end para sistemas internos com Vue.js e PrimeVue e integro APIs REST em Laravel e TOTVS RM.
 
 Sistemas que desenvolvi e mantenho:
-- **Agendamento** — centraliza reservas de salas de reunião, estacionamento e estações de trabalho
-- **Gestão de contatos** — melhora a abertura de chamados pelos clientes
-- **Controle de patrimônio** — movimentação e inventário de bens
+- **Agendamento** — centraliza reservas de salas de reunião, estacionamento e estações de trabalho, com mais de 3.000 reservas realizadas em 2026
+- **Gestão de contatos** — melhora a abertura de chamados pelos clientes; responsável pela manutenção de mais de 1.200 contatos da instituição
+- **Controle de patrimônio** — movimentação e inventário de bens, com mais de 150 movimentações nos 3 primeiros meses de implementação
 
 ## Foco atual
 
